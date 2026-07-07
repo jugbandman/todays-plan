@@ -1,4 +1,4 @@
-# What You Can Do with Today Process
+# What You Can Do with Today Plan
 
 Real examples of AI-powered daily workflow in action.
 
@@ -293,7 +293,7 @@ Moving 8 completed items older than 7 days to Archived section.
 
 **AI detects no config file:**
 ```markdown
-## Welcome to Today Process!
+## Welcome to Today Plan!
 
 I'll ask a few questions to customize your workflow.
 

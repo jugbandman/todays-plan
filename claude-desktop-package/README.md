@@ -1,4 +1,4 @@
-# Today's Dump - Starter Package
+# Today's Plan - Starter Package
 
 Ready-to-use folder for any AI with file access.
 
@@ -68,4 +68,4 @@ AI will learn to surface context from these locations.
 
 ---
 
-*See the main repo for full documentation: https://github.com/jugbandman/todays-dump*
+*See the main repo for full documentation: https://github.com/jugbandman/todays-plan*

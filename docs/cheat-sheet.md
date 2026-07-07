@@ -1,4 +1,4 @@
-# Today Process Cheat Sheet
+# Today Plan Cheat Sheet
 
 Print this. Keep it visible.
 

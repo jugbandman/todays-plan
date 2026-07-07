@@ -1,6 +1,6 @@
 # Extensions
 
-Optional add-ons to the core Today Process. Pick what fits your workflow.
+Optional add-ons to the core Today Plan. Pick what fits your workflow.
 
 ---
 

@@ -1,10 +1,10 @@
-# CLAUDE.md - Today's Dump
+# CLAUDE.md - Today's Plan
 
 This folder is set up for AI-powered daily planning.
 
 ## What This Is
 
-Today's Dump turns your morning brain dump into a structured action plan. AI reads your notes, tracks what's been sitting, and helps you prioritize.
+Today's Plan turns your morning brain dump into a structured action plan. AI reads your notes, tracks what's been sitting, and helps you prioritize.
 
 **Works with:** Claude Desktop, Claude Code, Cursor, Windsurf, VS Code + Copilot, Nimbalyst, AntiGravity, or any AI with file access.
 

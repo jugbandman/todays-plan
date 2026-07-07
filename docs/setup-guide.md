@@ -1,6 +1,6 @@
 # Setup Guide
 
-Connect Claude to your files for the full Today Process experience.
+Connect Claude to your files for the full Today Plan experience.
 
 ---
 
@@ -138,7 +138,7 @@ Same as A2 above, or use existing Obsidian vault.
 Add `CLAUDE.md` to your notes folder root:
 
 ```markdown
-# Today Process
+# Today Plan
 
 ## Folder Structure
 - `daily/today.md` - Current day

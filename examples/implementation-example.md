@@ -1,6 +1,6 @@
 # Implementation Example
 
-How one person (a consultant with multiple clients) set up the Today Process.
+How one person (a consultant with multiple clients) set up the Today Plan.
 
 ---
 
@@ -18,7 +18,7 @@ How one person (a consultant with multiple clients) set up the Today Process.
 vault/
 ├── ++Home/                    # Navigation MOCs
 ├── 00-inbox/                  # Quick capture
-├── 01-daily/                  # Today Process lives here
+├── 01-daily/                  # Today Plan lives here
 │   ├── today.md
 │   ├── templates/
 │   │   └── daily-template.md

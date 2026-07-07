@@ -1,4 +1,4 @@
-# Today's Dump
+# Today's Plan
 
 An AI-powered daily workflow that turns your morning brain dump into a structured action plan.
 
@@ -52,7 +52,7 @@ This isn't copy/paste to a chatbot. AI has **direct file access**:
 
 ## Compatible Tools
 
-Today's Dump works with any AI that can access your local files:
+Today's Plan works with any AI that can access your local files:
 
 | Tool | Type | File Access |
 |------|------|-------------|
@@ -214,7 +214,7 @@ This prevents the "infinite todo list" problem.
 
 ### Option A: Any AI Tool (Easiest)
 
-1. **Download the zip:** [todays-dump-starter.zip](todays-dump-starter.zip)
+1. **Download the zip:** [todays-plan-starter.zip](todays-plan-starter.zip)
 2. **Extract** to your Documents folder
 3. **Point your AI** at the folder (MCP, workspace, project folder)
 4. **Say:** "Read my CLAUDE.md and help me get started"
@@ -225,7 +225,7 @@ The zip includes everything ready to go - just extract and connect. Works with C
 
 ```bash
 # Clone the repo
-git clone https://github.com/jugbandman/todays-dump.git
+git clone https://github.com/jugbandman/todays-plan.git
 
 # Create skill folders
 mkdir -p ~/.claude/skills/start-my-day
@@ -233,9 +233,9 @@ mkdir -p ~/.claude/skills/end-of-day
 mkdir -p ~/.claude/skills/weekly-review
 
 # Copy skills
-cp today-process/templates/start-my-day.skill.md ~/.claude/skills/start-my-day/SKILL.md
-cp today-process/templates/end-of-day.skill.md ~/.claude/skills/end-of-day/SKILL.md
-cp today-process/templates/weekly-review.skill.md ~/.claude/skills/weekly-review/SKILL.md
+cp templates/start-my-day.skill.md ~/.claude/skills/start-my-day/SKILL.md
+cp templates/end-of-day.skill.md ~/.claude/skills/end-of-day/SKILL.md
+cp templates/weekly-review.skill.md ~/.claude/skills/weekly-review/SKILL.md
 
 # Edit paths in each skill to match your vault location
 ```
@@ -277,7 +277,7 @@ Then use `/start-my-day`, `/end-of-day`, `/weekly-review` commands.
 
 | File | Purpose |
 |------|---------|
-| [todays-dump-starter.zip](todays-dump-starter.zip) | Ready-to-use folder with all files |
+| [todays-plan-starter.zip](todays-plan-starter.zip) | Ready-to-use folder with all files |
 | [claude-desktop-package/](claude-desktop-package/) | Unzipped version |
 
 ---
@@ -364,7 +364,7 @@ Skills live at `~/.claude/skills/{name}/SKILL.md` (Claude Code) or are embedded 
 ## FAQ
 
 **Why not just ChatGPT web?**
-File access. Today's Dump needs AI that can read/write your actual files. ChatGPT web can't (yet). Use Claude Desktop, Cursor, Windsurf, or any AI tool with local file access.
+File access. Today's Plan needs AI that can read/write your actual files. ChatGPT web can't (yet). Use Claude Desktop, Cursor, Windsurf, or any AI tool with local file access.
 
 **Do I need Obsidian?**
 No. Any folder with markdown files works. Obsidian adds nice features (linking, plugins) but isn't required.

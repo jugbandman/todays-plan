@@ -5,6 +5,13 @@ date: YYYY-MM-DD
 
 # Today: [Day], [Month] [Date], [Year]
 
+## Today's Intent
+<!-- Start here, before tasks. Write intent first, the priorities serve it. -->
+- How I want to manifest for myself today:
+- What I want to manifest in the world today:
+
+**Today's intent:**
+
 ## Top 3 Priorities
 1.
 2.

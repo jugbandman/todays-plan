@@ -313,7 +313,7 @@ The skill learns your workflow over time.
 Check for config file at `daily/.today-process-config.md`. If not found:
 
 ```markdown
-## Welcome to Today Process!
+## Welcome to Today Plan!
 
 I'll ask a few questions to customize your workflow. You can always
 run `/configure-workflow` later to change these.
@@ -350,7 +350,7 @@ setup_complete: true
 asking_questions: true
 ---
 
-# Today Process Configuration
+# Today Plan Configuration
 
 ## Paths
 - vault: /path/to/vault
