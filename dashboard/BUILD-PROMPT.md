@@ -1,5 +1,7 @@
 # Build prompts for the Today Dashboard
 
+**The problem this solves.** A dashboard template is only useful once it shows your own day. These prompts have Claude fill it from your files, or bring its look to a system you already run.
+
 Two prompts. Prompt A builds the dashboard from your own files. Prompt B brings its look and its best features to a system you already run. Paste either one whole into Claude Code (or Claude with access to your notes folder), with `dashboard/template.html` from this repo in the folder or attached.
 
 Change the lines in `<angle brackets>` first.
@@ -97,3 +99,7 @@ When done, show me the page, the map, and the three features you think I will us
 - Run Prompt A once by hand. When it looks right, schedule it for every weekday morning in Claude Code or Cowork, so the page is fresh when you sit down.
 - Start with the inbox lane off if your email connector is not set up. Add it later with one line in the prompt.
 - Keep the High 5 at five. The picture on top only works because the number is small.
+
+---
+
+Free and open source under the MIT License. Questions? Email andy@remixsystems.co · [remixsystems.co](https://remixsystems.co)

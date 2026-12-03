@@ -1,5 +1,7 @@
 # Today Dashboard
 
+**The problem this solves.** Your plan lives in a text file, your email lives in another app, and your stray thoughts live nowhere. By noon you have lost track of which five things mattered.
+
 One page for your day. It turns the `today.md` this repo already builds into something you can tick, sort and talk to from your phone or your desk. Copy it as is, hand it to Claude with the build prompt, or borrow the look for a system you already run.
 
 ## What it holds
@@ -103,3 +105,11 @@ Ideas that fit the same five-step fill: a coffee pot that brews, a progress trai
 | `BUILD-PROMPT.md` | Prompt A builds it from your files. Prompt B brings the look to a system you already run |
 
 Talk to Claude, voice dictation and synced saving need the page opened in Claude (claude.ai or the Claude app). Everything else works in any browser.
+
+## License
+
+MIT, see [LICENSE](../LICENSE).
+
+---
+
+Free and open source under the MIT License. Questions? Email andy@remixsystems.co · [remixsystems.co](https://remixsystems.co)
