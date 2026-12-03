@@ -71,6 +71,14 @@ See [Setup Guide](docs/setup-guide.md) for tool-specific setup.
 
 ---
 
+## The Today Dashboard
+
+Your `today.md` as one page you can tick, sort and talk to from your phone. High 5, quick hits, to-dos by lane, emails to answer with drafts in your voice, a capture box for the day, and Talk to Claude. Two looks, a mountain ridge or a brew tank that pours a pint when your High 5 is done.
+
+See [dashboard/](dashboard/README.md). Open `dashboard/template.html` in a browser to try it, or give Claude the [build prompt](dashboard/BUILD-PROMPT.md).
+
+---
+
 ## Quick Start
 
 ### Option 1: Just Try the Methodology (No Setup)
@@ -265,6 +273,13 @@ Then use `/start-my-day`, `/end-of-day`, `/weekly-review` commands.
 | [docs/setup-guide.md](docs/setup-guide.md) | Full setup for Desktop and Code |
 | [docs/extensions.md](docs/extensions.md) | Optional features (calendar, time blocking) |
 | [docs/cheat-sheet.md](docs/cheat-sheet.md) | Quick reference |
+
+### Dashboard
+
+| File | Purpose |
+|------|---------|
+| [dashboard/template.html](dashboard/template.html) | The Today Dashboard page, one file |
+| [dashboard/BUILD-PROMPT.md](dashboard/BUILD-PROMPT.md) | Prompts to build it from your files, or bring its look to your own system |
 
 ### Examples
 
